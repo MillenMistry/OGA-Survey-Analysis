@@ -1,0 +1,18 @@
+# macOS / R / editor clutter
+.DS_Store
+.Rhistory
+.Rapp.history
+.RData
+.Rproj.user/
+Rplots.pdf
+.vscode/
+~$*
+
+# Survey data and anything derived from it — kept local for privacy (see README)
+*.xlsx
+*.xls
+*.csv
+*.pptx
+output/
+output_tour/
+output_interclub/
